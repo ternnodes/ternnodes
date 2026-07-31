@@ -17,3 +17,5 @@ chains, monitoring-first operations.
 - Hetzner / OVH for sentries and RPC tiers
 - Separate signing host, no public exposure
 
+Sentries in front, signer kept cold and off the public path. Reach me through
+issues in any of the repos below.
